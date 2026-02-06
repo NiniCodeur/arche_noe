@@ -1,0 +1,5 @@
+{
+  "name": "L'arche de Noe - Gestion Vétérinaire",
+  "description": "Une application web complète pour la gestion d'un cabinet vétérinaire, incluant le suivi des clients, la gestion financière, les statistiques et le contrôle des stocks, avec support de l'export Excel.",
+  "requestFramePermissions": []
+}
